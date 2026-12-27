@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 312" width="1280" height="312" role="img" aria-labelledby="title desc">
+  <title id="title">rnva822-alt · Backend systems and developer tools</title>
+  <desc id="desc">Two streams of packets pass through an isometric array of server modules.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".3">
+      <stop stop-color="#0b1823"/><stop offset=".64" stop-color="#102739"/><stop offset="1" stop-color="#0a1b29"/>
+    </linearGradient>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+    <mask id="gridMask"><rect width="1280" height="312" fill="url(#fade)"/></mask>
+    <pattern id="isometric" x="0" y="0" width="104" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 0 104 60M0 60 104 0" stroke="#71a4b9" stroke-opacity=".18" stroke-width="1" fill="none"/>
+      <path d="M49 30h6m-3-3v6" stroke="#70a7bb" opacity=".48"/>
+    </pattern>
+    <g id="box" stroke-linejoin="round" stroke-width="1.45">
+      <path d="M0 -32 56 0 0 32-56 0Z" fill="#25465a" stroke="#5b8296"/>
+      <path d="M-56 0 0 32V61L-56 29Z" fill="#1a3447" stroke="#50768b"/>
+      <path d="M56 0 0 32V61L56 29Z" fill="#102638" stroke="#50768b"/>
+      <path d="M-42 19l17 10" fill="none" stroke="#89e4d1" stroke-width="3"/>
+      <circle cx="40" cy="22" r="2" fill="#a5ecde"/>
+    </g>
+    <g id="unit" stroke-linejoin="round" stroke-width="1.45">
+      <path d="M0 -32 56 0 0 32-56 0Z" fill="#92f5da" stroke="#b2ffec"/>
+      <path d="M-56 0 0 32V66L-56 34Z" fill="#3cbaa8" stroke="#91f6de"/>
+      <path d="M56 0 0 32V66L56 34Z" fill="#218776" stroke="#91f6de"/>
+      <path d="M-43 20l19 11m29 20 35-20" stroke="#c1fff0" stroke-width="3"/>
+      <path d="M-21-1l13-8M-21-1l13 8M21 1l-13-8M21 1 8 9M-2 10 2-10" fill="none" stroke="#136559" stroke-width="3"/>
+    </g>
+    <g id="dot"><circle r="8" fill="#74ebd3" opacity=".14"/><circle r="4" fill="#a0fbe4"/></g>
+    <g id="packet" stroke="#ffd2a1" stroke-linejoin="round">
+      <path d="M0-8 14 0 0 8-14 0Z" fill="#ffcd94"/>
+      <path d="M-14 0 0 8V23L-14 15Z" fill="#f6935a"/>
+      <path d="M14 0 0 8V23L14 15Z" fill="#c76c41"/>
+    </g>
+    <clipPath id="edge"><rect width="1280" height="312" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1280" height="312" fill="url(#ink)"/>
+    <rect width="1280" height="312" mask="url(#gridMask)" fill="url(#isometric)"/>
+    <g fill="none" stroke-linejoin="round" stroke-width="2">
+      <path d="M611 314 809 200 738 159 928 49 838-3 M780 327 991 205 1187 318M1010 102 1199-7M1130 182 1279 96" stroke="#598ca2" opacity=".7"/>
+      <path d="M688 237 768 191 850 238 987 159 1139 247 1303 152M837-6 968 70 1052 22 1162 85 1305 3" stroke="#81e7d1"/>
+      <path d="M661 75 805 158 1028 29 1249 157M746 300 853 238" stroke="#ffb078" stroke-dasharray="5 7"/>
+    </g>
+    <use xlink:href="#dot" x="688" y="237"/><use xlink:href="#dot" x="768" y="191"/>
+    <use xlink:href="#dot" x="1052" y="22"/><use xlink:href="#dot" x="1162" y="85"/>
+    <use xlink:href="#dot" x="1139" y="247"/><use xlink:href="#dot" x="850" y="238"/>
+    <use xlink:href="#packet" x="722" y="95"/><use xlink:href="#packet" x="1194" y="199"/>
+    <use xlink:href="#packet" x="1218" y="37"/>
+    <use xlink:href="#box" x="961" y="78"/><use xlink:href="#box" x="961" y="44"/>
+    <use xlink:href="#box" x="894" y="116"/><use xlink:href="#box" x="1028" y="116"/>
+    <use xlink:href="#box" x="827" y="154"/><use xlink:href="#box" x="1095" y="154"/>
+    <use xlink:href="#box" x="961" y="154"/><use xlink:href="#box" x="894" y="192"/>
+    <use xlink:href="#box" x="1028" y="192"/><use xlink:href="#box" x="961" y="230"/>
+    <use xlink:href="#unit" x="961" y="103"/>
+    <path d="m58 58 13-13m0 13 13-13" stroke="#8bedcf" stroke-width="4.4" stroke-linecap="round"/>
+    <text x="101" y="59" font-family="SFMono-Regular,Consolas,monospace" font-size="22" letter-spacing="2.8" fill="#d9edf5">rnva822-alt</text>
+    <g font-family="Inter,Arial,Helvetica,sans-serif" font-weight="700" font-size="75" letter-spacing="-3.2">
+      <text x="54" y="154" fill="#f3f8fc">Backend systems</text>
+      <text x="54" y="241" fill="#89edd4">&amp; developer tools</text>
+    </g>
+  </g>
+</svg>
