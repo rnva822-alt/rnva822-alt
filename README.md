@@ -6,6 +6,16 @@
 
 [Replay the crash ↗](https://rnva822-alt.github.io/shiftqueue/) &nbsp;·&nbsp; [Try a stale write](https://github.com/rnva822-alt/shiftqueue#try-a-stale-write) &nbsp;·&nbsp; [Read the locking strategy](https://github.com/rnva822-alt/shiftqueue/blob/main/docs/architecture.md) &nbsp;·&nbsp; [Diagnose a stalled queue](https://github.com/rnva822-alt/shiftqueue#diagnose-a-stalled-queue)
 
+### Systems labs
+
+**[QuorumTrail](https://github.com/rnva822-alt/quorumtrail) · Go + WebAssembly**
+
+[Split a five-node Raft cluster](https://rnva822-alt.github.io/quorumtrail/) and give two leaders different values for the same key. Watch which entry survives, then edit the failure sequence and run it again. [How the voters repair their logs](https://github.com/rnva822-alt/quorumtrail/blob/main/docs/architecture.md)
+
+**[Spillframe](https://github.com/rnva822-alt/spillframe) · C++20**
+
+[Follow a SQL query through nine runs](https://rnva822-alt.github.io/spillframe/). Changing the sort buffer and merge width cut the number of merge passes from nine to two on the same 25,000 orders. [Inside the query engine](https://github.com/rnva822-alt/spillframe/blob/main/docs/architecture.md)
+
 ### Five more engineering problems
 
 | Project | Try the example | Inside the code |
